@@ -17,7 +17,7 @@ The group members understanding the gameplay was regarded as very important, as 
 ## Cadence: 
 We work on this about an hour a week.  
 We work together in person when possible.  Members can participate virtually when in-person isn't possible/convenient.  
-This group is not open to participants outside our corporation at this time (reference [Ownership](https://github.com/JChrisCompton/SolitareTDD/wiki/_new#ownership) below)
+This group is not open to participants outside our corporation at this time (reference [Ownership](https://github.com/JChrisCompton/SolitareTDD/wiki#ownership) below)
 
 ## Architectural/Design decisions: 
 When I write them, I'll put them here, or I may put them within the project so it travels with the code - it has already been forked once, but that may be the max number of times :-) 
